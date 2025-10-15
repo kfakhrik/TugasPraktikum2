@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tugas Praktikum 2</title>
+    </head>
+    <body>
+        <h1>Absensi Mahasiswa Teknik Informatika</h1>
+        <table border="1" style="text-align: center">
+            <tr>
+                <td rowspan="3">No</td>
+                <td rowspan="3">NPM</td>
+                <td rowspan="3">Nama</td>
+                <td colspan="7">Pertemuan</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>9-Feb</td>
+                <td>16-Feb</td>
+                <td>23-Feb</td>
+                <td>2-Mar</td>
+                <td>9-Mar</td>
+                <td>16-Mar</td>
+                <td>23-Mar</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>5520124147</td>
+                <td>Muhammad Fakhri Khairullah</td>
+                <td>v</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>2222222222</td>
+                <td>Luan Olivera</td>
+                <td>v</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>3333333333</td>
+                <td>Yuto Horigome</td>
+                <td>v</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+        
+        <title>Form Mahasiswa</title>
+        <style>
+            fieldset {
+                width: 60%;
+                margin-bottom: 15px;
+            }
+            legend {
+                font-weight: bold;
+            }
+            table {
+                width: 100%;
+            }
+            td {
+                padding: 5px;
+                vertical-align: top;
+            }
+            h2 {
+                font-family: Arial;
+            }
+        </style>
+    </head>
+    <body>
+
+        <h1>Form Mahasiswa</h1>
+
+        <form>
+            <fieldset>
+                <legend>Data Mahasiswa</legend>
+                <table>
+                    <tr>
+                        <td>Nama</td><td>:</td>
+                        <td><input type="text" name="nama"></td>
+                    </tr>
+                    <tr>
+                        <td>NPM</td><td>:</td>
+                        <td><input type="text" name="npm"></td>
+                    </tr>
+                    <tr>
+                        <td>Kelas</td><td>:</td>
+                        <td>
+                            <select name="kelas">
+                                <option>-</option>
+                                <option>A</option>
+                                <option>B</option>
+                                <option>C</option>
+                                <option>D</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Jenis Kelamin</td><td>:</td>
+                        <td>
+                            <input type="radio" name="jk" value="pria">Pria
+                            <input type="radio" name="jk" value="wanita">Wanita
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <fieldset>
+                <legend>Tempat Tinggal Mahasiswa</legend>
+                <table>
+                    <tr>
+                        <td>Alamat</td><td>:</td>
+                        <td><textarea name="alamat" rows="3" cols="30"></textarea></td>
+                    </tr>
+                    <tr>
+                        <td>Kecamatan</td><td>:</td>
+                        <td><input type="text" name="kecamatan"></td>
+                    </tr>
+                    <tr>
+                        <td>Kabupaten/Kotamadya</td><td>:</td>
+                        <td><input type="text" name="kota"></td>
+                    </tr>
+                    <tr>
+                        <td>Provinsi</td><td>:</td>
+                        <td><input type="text" name="provinsi"></td>
+                    </tr>
+                    <tr>
+                        <td>Kode Pos</td><td>:</td>
+                        <td><input type="number" name="kodepos"></td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <fieldset>
+                <legend>Lain-lainnya</legend>
+                <table>
+                    <tr>
+                        <td>Bahasa Pemrograman</td><td>:</td>
+                        <td>
+                            <input type="checkbox" name="bahasa" value="C/C++">C/C++
+                            <input type="checkbox" name="bahasa" value="GoLang">Go Lang
+                            <input type="checkbox" name="bahasa" value="Python">Python
+                            <input type="checkbox" name="bahasa" value="Lainnya">Lainnya
+                            <br>
+                            <input type="checkbox" name="bahasa" value="PHP">PHP
+                            <input type="checkbox" name="bahasa" value="Javascript">Javascript
+                            <input type="checkbox" name="bahasa" value="Ruby">Ruby
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Kegiatan</td><td>:</td>
+                        <td>
+                            <input type="checkbox" name="kegiatan" value="Organisasi Kemahasiswaan">Organisasi Kemahasiswaan
+                            <input type="checkbox" name="kegiatan" value="Bidang Olahraga">Bidang Olahraga
+                            <input type="checkbox" name="kegiatan" value="Lainnya">Lainnya
+                            <br>
+                            <input type="checkbox" name="kegiatan" value="Organisasi di Luar Kampus">Organisasi di Luar Kampus
+                            <input type="checkbox" name="kegiatan" value="Bidang Seni">Bidang Seni
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+    </body>
+</html>
